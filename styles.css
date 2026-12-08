@@ -4,6 +4,16 @@
   margin-top: 0.9em;
 }
 
+/* Preserve the full title screen, including its title and raft, at every width. */
+.hero-visual.hero-visual--menu {
+  background: #062631;
+}
+
+.hero-visual--menu img {
+  object-fit: contain;
+  object-position: center;
+}
+
 .art-assets {
   grid-column: 1 / -1;
   display: flex;
